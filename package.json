@@ -1,0 +1,9 @@
+{
+  "name": "site-natalya-nezgovorova-landings",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сайт Натальи Незговоровой - лендинги и сайты для малого бизнеса",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}
